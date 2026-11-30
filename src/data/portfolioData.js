@@ -3,6 +3,8 @@
  * Minimal, editorial portfolio structure optimized for clarity, typography, and whitespace.
  */
 
+const base = import.meta.env.BASE_URL || '/';
+
 export const personalInfo = {
   name: "Mudita Purohit",
   initials: "MP",
@@ -15,7 +17,7 @@ export const personalInfo = {
   github: "https://github.com/muditapurohit",
   location: "Jodhpur, Rajasthan, India",
   status: "Available for Projects & Full-time Roles",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: `${base}resume.pdf`,
 };
 
 export const experience = [
@@ -110,7 +112,7 @@ export const featuredWebsites = [
     title: "Job Site Cabinets",
     category: "Wholesale & Construction",
     liveUrl: "https://jobsitecabinets.com/",
-    screenshot: "/projects/jobsitecabinets.jpg",
+    screenshot: `${base}projects/jobsitecabinets.jpg`,
     brief: "A wholesale cabinetry portal engineered for contractors and builders in New Jersey, featuring custom door style catalogs and fast quote workflows.",
     overview: "Job Site Cabinets is a wholesale cabinetry provider in New Jersey. The website serves contractors, home builders, and commercial developers by showcasing premium door lines (Fabuwood and Wolf Home Products), interactive style catalogs, and streamlined inquiry and appointment workflows.",
     problemSolved: "The client needed a modern, responsive website that would clearly present technical door line specifications, facilitate rapid quote inquiries, and load fast without clunky e-commerce bloat.",
@@ -130,7 +132,7 @@ export const featuredWebsites = [
     title: "Team Liberty",
     category: "Advisory & Partner Network",
     liveUrl: "https://teamliberty.us/",
-    screenshot: "/projects/teamliberty.jpg",
+    screenshot: `${base}projects/teamliberty.jpg`,
     brief: "A multidisciplinary partner referral directory connecting clients with vetted advisors across health, wealth, real estate, and legacy planning.",
     overview: "Team Liberty is a multidisciplinary service network that connects individuals with trusted professionals and strategic partners across healthcare, wealth preservation, trusts/probate, real estate, and personal development.",
     problemSolved: "The network required an organized digital directory that presents multiple distinct service verticals under one unified brand identity with clear navigation pathways.",
@@ -150,7 +152,7 @@ export const featuredWebsites = [
     title: "Three Lakes MD",
     category: "Medical Wellness Clinic",
     liveUrl: "https://threelakesmd.com/",
-    screenshot: "/projects/threelakesmd.jpg",
+    screenshot: `${base}projects/threelakesmd.jpg`,
     brief: "A physician-guided medical weight loss and wellness clinic website in South Carolina, featuring educational treatment layouts and consultation booking.",
     overview: "Three Lakes MD provides personalized medical weight loss, NAD+ Injection Therapy, and Peptide Therapy under expert clinical guidance in Seneca, South Carolina.",
     problemSolved: "The clinic needed dedicated, educational service pages that explain complex medical treatments clearly while inspiring patient trust and driving consultation bookings.",
@@ -239,7 +241,7 @@ export const curatedPlugins = [
     title: "Final Suspect DTDC Shipping Integration",
     category: "Logistics Integration",
     liveUrl: "https://finalsuspect.com/dtdc-shipping-dashboard/",
-    screenshot: "/projects/finalsuspect-shipping.jpg",
+    screenshot: `${base}projects/finalsuspect-shipping.jpg`,
     brief: "Direct logistics integration for WooCommerce with DTDC Courier API v4, automated AWB generation, and tracking dashboards.",
     mainTech: "WooCommerce & DTDC API",
     status: "Production Implemented",
@@ -268,7 +270,7 @@ export const allOtherProjects = [
     category: "Websites",
     type: "Luxury Event Venue & Planning",
     liveUrl: "https://www.multiplicityevents.com/",
-    screenshot: "/projects/multiplicity.png",
+    screenshot: `${base}projects/multiplicity.png`,
     brief: "Luxury wedding venue showcase featuring bespoke Divi layouts, service tier cards, and custom booking inquiry workflows.",
     overview: "Multiplicity Wedding & Events is a boutique venue in Katy, TX. The website showcases venue grounds, private bridal suites, corporate event packages, and floral services.",
     problemSolved: "Transforming a standard website into a soft, feminine luxury digital experience with custom service pricing tables and an intuitive date-inquiry flow.",
