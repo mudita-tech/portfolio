@@ -1,0 +1,24 @@
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment & local state
+.env
+.env.local
+state.json
+
+# Temporary QA screenshots & capture scripts
+*_desktop*.png
+*_mobile*.png
+redesign_*.png
+editorial_*.png
+dark_*.png
+card_*.png
+capture_portfolio_sites.py

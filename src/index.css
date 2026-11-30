@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #111214;
+    color: #F4F4F5;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #111214;
+    color: #F4F4F5;
+  }
+}
+
+/* Subtle surface gradient for hero depth */
+.hero-surface-gradient {
+  background: radial-gradient(ellipse 80% 60% at 100% 0%, rgba(163, 230, 53, 0.06) 0%, transparent 65%);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111214;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F46;
+}
